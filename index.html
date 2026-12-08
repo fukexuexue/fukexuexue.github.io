@@ -8,18 +8,29 @@
       @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&display=swap');
       .pub-row:not(:last-child) { margin-bottom: 20px; }
       @media screen and (min-width: 721px) {
+        html { scrollbar-width: none; }
+        html::-webkit-scrollbar { display: none; }
         .wrapper > header {
-          max-height: calc(100svh - 116px);
+          --sidebar-top: clamp(76px, 19svh, 142px);
+          position: fixed;
+          top: var(--sidebar-top);
+          left: max(36px, calc((100% - 1080px) / 2));
+          width: 235px;
+          max-height: calc(100svh - var(--sidebar-top) - 16px);
           overflow-y: auto;
         }
+        .wrapper > section { grid-column: 2; }
         .wrapper > header .profile-main {
           display: block;
           width: 100%;
           height: auto;
-          max-height: clamp(112px, calc(100svh - 395px), 400px);
+          max-height: clamp(60px, calc(100svh - var(--sidebar-top) - 250px), 400px);
           object-fit: cover;
           object-position: center 42%;
         }
+      }
+      @media screen and (min-width: 721px) and (max-width: 1000px) {
+        .wrapper > header { left: 24px; width: 205px; }
       }
       .research-affiliation { white-space: nowrap; }
       .research-logo { display: inline-block; height: 0.85em; width: auto; vertical-align: -0.04em; margin-right: 0.3em; }
