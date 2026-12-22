@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kexue Shirley Fu</title>
+    <title>Kexue Shirley Fu | HCI and AI Researcher</title>
+    <meta name="description" content="Kexue Shirley Fu is an HCI and AI researcher at City University of Hong Kong. She studies how AI agents can model evolving human intent from multimodal interactions.">
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&display=swap');
       .pub-row:not(:last-child) { margin-bottom: 20px; }
@@ -110,6 +111,23 @@
 
 
     <link rel="stylesheet" href="assets/css/gallery.css?v=20261031-calligraphy">
+    <style>
+      .research-focus { font-size: 1.25em; line-height: 1.4; margin-bottom: 18px; }
+      #research-interests ~ p { margin-bottom: 14px; }
+      #publications { margin-top: 48px; }
+      .publication-header { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+      .publication-header h2 { font: 400 clamp(34px, 4vw, 39px)/1.3 'Bodoni Moda', Georgia, serif; letter-spacing: -1px; }
+      .publication-header :is(h2, .pub-filter-bar) { margin: 0; }
+      .topic-links { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 20px 0 30px; font: 15px/1.6 'Source Sans 3', Arial, sans-serif; }
+      .topic-links a { text-decoration: underline; text-decoration-color: #a8bebb; text-underline-offset: 4px; }
+      .topic-links a:hover { text-decoration-color: currentColor; }
+      @media (max-width: 480px) {
+        .topic-links { display: grid; grid-template-columns: auto auto; gap: 10px; font-size: 14px; }
+      }
+      @media print { .topic-links, .pub-filter-bar { display: none; } }
+      .publications > h3 { font-size: 18px; font-weight: 600; color: #365b64; }
+      .publications > h3, .bibliography > li[id] { scroll-margin-top: 95px; }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#about-me">Skip to content</a>
@@ -186,15 +204,21 @@
       </header>
       <section>
 
-      <div id="about-me" class="page-note">About</div>
+      <div id="about-me" class="page-note">HCI &amp; AI researcher</div>
 
 <div class="intro-heading"><h1>Kexue <em>Shirley</em> Fu</h1></div>
 
-<p style="text-align: justify;">I am a fourth-year PhD candidate working at the intersection of HCI and AI at <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a>, where I work with <a href="https://recfro.github.io/">Prof. RAY LC</a>, <a href="https://shengdongzhao.com/">Prof. Shengdong Zhao</a>, and <a href="https://www.scm.cityu.edu.hk/people/lei-qinyuan">Prof. Qinyuan Lei</a>. I was also a visiting scholar at <a href="https://www.nd.edu/">the University of Notre Dame</a>, working with <a href="https://toby.li/">Prof. Toby Jiajun Li</a>. I was a Research Scientist Intern at <span class="research-affiliation"><img class="research-logo research-logo--adobe" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Adobe_Corporate_logo.svg" alt=""><a href="https://research.adobe.com/">Adobe Research</a></span> and <span class="research-affiliation"><img class="research-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_icon.svg" alt=""><a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a></span>.</p>
+<p class="research-focus">I study how AI agents can <strong>model evolving human intent</strong> as people move between sketches, images, and text.</p>
 
-<h2 id="research-interests" style="margin-top: 25px;">Research interests</h2>
+<p>I am a fourth-year PhD candidate at <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a>, where I work with <a href="https://recfro.github.io/">Prof. RAY LC</a>, <a href="https://shengdongzhao.com/">Prof. Shengdong Zhao</a>, and <a href="https://www.scm.cityu.edu.hk/people/lei-qinyuan">Prof. Qinyuan Lei</a>. I was a visiting scholar at <a href="https://www.nd.edu/">the University of Notre Dame</a> with <a href="https://toby.li/">Prof. Toby Jiajun Li</a>. I have also held research internships at <span class="research-affiliation"><img class="research-logo research-logo--adobe" onerror="this.style.display='none'" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Adobe_Corporate_logo.svg" alt=""><a href="https://research.adobe.com/">Adobe Research</a></span> and <span class="research-affiliation"><img class="research-logo" onerror="this.style.display='none'" src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_icon.svg" alt=""><a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a></span>.</p>
 
-<p style="text-align: justify;">I study <strong style="color: #1a3a5c;">multimodal human–AI collaboration</strong>, focusing on designing and benchmarking <strong style="color: #1a3a5c;">agentic workflows</strong> that empower human creativity. I am particularly interested in how multimodal interaction traces can serve as learning signals for AI agents to acquire tacit human knowledge and adapt to evolving creative goals.</p>
+<h2 id="research-interests">Research</h2>
+
+<p>In our <a href="#momix">MoMix</a> study, a designer used reference images to reshape the body and legs of a chair but kept the wheels he had sketched. How can an AI agent infer what to change and what to preserve as an idea evolves?</p>
+
+<p>I build <strong>multimodal interfaces</strong> and collect interaction traces through <strong>user studies</strong> with designers and writers. I am exploring new methods for <strong>synthetic data generation</strong> that use these traces to simulate how intent changes across a sequence of edits.</p>
+
+<p>I am also interested in building <strong>interactive evaluation environments</strong> for agents trained with reinforcement learning (RL). I want to measure how well agents adapt to a new goal while preserving earlier choices that still matter to the user.</p>
 
   <div id="news-header" style="display: flex; align-items: center; gap: 10px; margin: 40px 0 20px;">
     <span style="color: #2c3e50; font-size: 24px;">📣</span>
@@ -202,9 +226,6 @@
   </div>
 
   <div class="news-container" tabindex="0" role="region" aria-label="Latest news, scroll for older updates">
-    <div class="news-item">
-      <strong>[Dec 2026]</strong> I will serve as an Associate Chair (AC) on the Papers Program Committee for <span style="color: #1a3a5c;">ACM Creativity &amp; Cognition 2027 (C&amp;C '27)</span>!
-    </div>
     <div class="news-item">
       <strong>[Dec 2026]</strong> I’m joining the Future Media Experience group at <span class="research-affiliation"><img class="research-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_icon.svg" alt=""><a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a></span> as a Research PM and Engineering Intern, working across Hong Kong and Beijing. I’ll build and prototype new kinds of agentic media experiences. 🎬🤖
     </div>
@@ -307,17 +328,22 @@
     </div>
   </div>
 
-<div id="publications" class="section-anchor"></div>
-<br>
-<div class="publications">
-  <div class="page-note">Research &amp; practice</div><h2>Publications</h2>
-  <div class="pub-filter-bar">
-    <button id="btn-all" aria-pressed="true" class="pub-filter-btn active" onclick="filterPubs('all')">All Publications</button>
-    <button id="btn-first" aria-pressed="false" class="pub-filter-btn" onclick="filterPubs('first')">Selected Publications</button>
+<div id="publications" class="publications">
+  <div class="publication-header">
+    <h2>Publications</h2>
+    <div class="pub-filter-bar" role="group" aria-label="Filter publications by authorship">
+      <button id="btn-all" aria-pressed="true" class="pub-filter-btn active" onclick="filterPubs('all')">All papers</button>
+      <button id="btn-first" aria-pressed="false" class="pub-filter-btn" onclick="filterPubs('first')">First-author papers</button>
+    </div>
   </div>
+  <nav class="topic-links" aria-label="Jump to a research topic">
+    <a href="#multimodal-intent">Multimodal intent</a>
+    <a href="#ai-writing">AI-assisted writing</a>
+    <a href="#memory">Memory and engagement</a>
+    <a href="#embodied-interaction">Embodied interaction</a>
+  </nav>
 
-  <h3><span style="color:#c47c2b;">Multimodal Interfaces for Developing Ideas</span></h3>
-
+  <h3 id="multimodal-intent">Expressing intent through multimodal interfaces</h3>
   <ol class="bibliography">
     <li data-first-author="true" id="momix">
       <div class="pub-row">
@@ -358,32 +384,10 @@
         </div>
       </div>
     </li>
-
-
-
-
   </ol>
 
-  <h3><span style="color:#c47c2b;">Human-AI Collaboration for Science Communication</span></h3>
+  <h3 id="ai-writing">Human control in AI-assisted writing</h3>
   <ol class="bibliography">
-
-    <li data-first-author="true">
-      <div class="pub-row">
-        <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-          <a class="paper-image-link" href="https://dl.acm.org/doi/epdf/10.1145/3861332" aria-label="Read paper: Crafting Memorable Science Stories: Harnessing the Power of Narrative Peaks in Online Science Videos"><img src="assets/img/taxonomy.png" class="teaser img-fluid z-depth-1" /></a>
-          <abbr class="badge">TOCHI</abbr>
-        </div>
-        <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-          <div class="title"><a href="https://dl.acm.org/doi/epdf/10.1145/3861332" target="_blank" rel="noopener" style="color: #1a3a5c;">Crafting Memorable Science Stories: Harnessing the Power of Narrative Peaks in Online Science Videos</a></div>
-          <div class="author"> <strong>Kexue Fu</strong>, Yawen Zhang, Hiu Man Ho, Wenzhe Hu, RAY LC, Qinyuan Lei, Shengdong Zhao </div>
-          <div class="periodical"><em>Accepted, ACM Transactions on Computer-Human Interaction <strong>(TOCHI)</strong></em></div>
-          <div class="links">
-            <a href="https://dl.acm.org/doi/epdf/10.1145/3861332" class="btn btn-sm z-depth-0" role="button" style="font-size:12px;">DOI</a>
-          </div>
-        </div>
-      </div>
-    </li>
-
     <li data-first-author="true">
       <div class="pub-row">
         <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
@@ -426,13 +430,27 @@
         </div>
       </div>
     </li>
-
   </ol>
 
-
-  <!-- 主题 1: HCI -->
-  <h3><span style="color:#c47c2b;">Interactive Media for Storytelling and Cultural Engagement</span></h3>
+  <h3 id="memory">Memory and engagement in interactive media</h3>
   <ol class="bibliography">
+    <li data-first-author="true">
+      <div class="pub-row">
+        <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+          <a class="paper-image-link" href="https://dl.acm.org/doi/epdf/10.1145/3861332" aria-label="Read paper: Crafting Memorable Science Stories: Harnessing the Power of Narrative Peaks in Online Science Videos"><img src="assets/img/taxonomy.png" class="teaser img-fluid z-depth-1" /></a>
+          <abbr class="badge">TOCHI</abbr>
+        </div>
+        <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+          <div class="title"><a href="https://dl.acm.org/doi/epdf/10.1145/3861332" target="_blank" rel="noopener" style="color: #1a3a5c;">Crafting Memorable Science Stories: Harnessing the Power of Narrative Peaks in Online Science Videos</a></div>
+          <div class="author"> <strong>Kexue Fu</strong>, Yawen Zhang, Hiu Man Ho, Wenzhe Hu, RAY LC, Qinyuan Lei, Shengdong Zhao </div>
+          <div class="periodical"><em>Accepted, ACM Transactions on Computer-Human Interaction <strong>(TOCHI)</strong></em></div>
+          <div class="links">
+            <a href="https://dl.acm.org/doi/epdf/10.1145/3861332" class="btn btn-sm z-depth-0" role="button" style="font-size:12px;">DOI</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
     <li data-first-author="true">
       <div class="pub-row">
         <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
@@ -486,13 +504,9 @@
         </div>
       </div>
     </li>
-
-
-    <!-- 其他 HCI 相关出版物 -->
   </ol>
 
-  <!-- 主题 2: VR -->
-  <h3><span style="color:#c47c2b;">Embodied Interaction for Communication and Performance</span></h3>
+  <h3 id="embodied-interaction">Embodied interaction in virtual reality and robotics</h3>
   <ol class="bibliography">
     <li data-first-author="true">
       <div class="pub-row">
@@ -548,12 +562,10 @@
         </div>
       </div>
     </li>
-
-
   </ol>
 
   <div style="font-size: 0.8em; color: #666;">
-    See my full publication in <a href="https://scholar.google.com/citations?user=_IuBt04AAAAJ&hl=zh-CN" target="_blank">Google Scholar</a>
+    See my full publication list on <a href="https://scholar.google.com/citations?user=_IuBt04AAAAJ&hl=zh-CN" target="_blank">Google Scholar</a>
   </div>
 </div>
 
@@ -583,7 +595,7 @@
   color: #666;
   margin-top: 20px;
 ">
-  &copy; 2026 by Kexue Shirley Fu | Last updated: Dec 19, 2026
+  &copy; 2026 by Kexue Shirley Fu | Last updated: Dec 22, 2026
 </footer>
 
 
